@@ -1,0 +1,9 @@
+{
+  "name": "Namer - Baby Name Explorer",
+  "description": "Discover meaningful baby names from 20+ cultures. Filter by origin, meaning, gender. Beautiful cards.",
+  "date": "2026-06-05",
+  "icon": "👶",
+  "type": "web",
+  "tech": "react",
+  "tags": ["luarbiasa", "parenting", "culture"]
+}
